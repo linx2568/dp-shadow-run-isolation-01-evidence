@@ -1,0 +1,72 @@
+{
+ "commit": "f4702beb43f170b0d6ebe4e8b6fb7996364e6eeb",
+ "all_match": true,
+ "results": [
+  {
+   "file": "evidence/DP-SHADOW-RUN-ISOLATION-01-REPORT.md",
+   "http": 200,
+   "bytes": 20469,
+   "sha256_match": true
+  },
+  {
+   "file": "evidence/archive_verification.json",
+   "http": 200,
+   "bytes": 1932122,
+   "sha256_match": true
+  },
+  {
+   "file": "evidence/boundary_inventory.json",
+   "http": 200,
+   "bytes": 1932399,
+   "sha256_match": true
+  },
+  {
+   "file": "evidence/code-delta-excerpts.md",
+   "http": 200,
+   "bytes": 3502,
+   "sha256_match": true
+  },
+  {
+   "file": "evidence/core_test_isolation.log",
+   "http": 200,
+   "bytes": 66629,
+   "sha256_match": true
+  },
+  {
+   "file": "evidence/desktop_test_isolation.log",
+   "http": 200,
+   "bytes": 13368,
+   "sha256_match": true
+  },
+  {
+   "file": "evidence/run_id.rs",
+   "http": 200,
+   "bytes": 12824,
+   "sha256_match": true
+  },
+  {
+   "file": "evidence/sample-legacy-killswitch.ndjson",
+   "http": 200,
+   "bytes": 205,
+   "sha256_match": true
+  },
+  {
+   "file": "evidence/sample-legacy-label.json",
+   "http": 200,
+   "bytes": 517,
+   "sha256_match": true
+  },
+  {
+   "file": "evidence/sample-new-record.jsonl",
+   "http": 200,
+   "bytes": 852,
+   "sha256_match": true
+  },
+  {
+   "file": "evidence/sample-new-run-manifest.json",
+   "http": 200,
+   "bytes": 569,
+   "sha256_match": true
+  }
+ ]
+}

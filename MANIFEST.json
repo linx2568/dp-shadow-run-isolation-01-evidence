@@ -1,6 +1,6 @@
 {
  "task": "DP-SHADOW-RUN-ISOLATION-01",
- "generated_at": "2026-12-14T16:51:47+08:00",
+ "generated_at": "2026-12-14T16:54:37+08:00",
  "repo": "D:\\dev\\projects\\deep-prediction",
  "head": "af7eaa08c3b99247fe9927ec971bd3ed86daee04",
  "branch": "main",
@@ -11,8 +11,8 @@
  "files": [
   {
    "file": "evidence/DP-SHADOW-RUN-ISOLATION-01-REPORT.md",
-   "bytes": 20469,
-   "sha256": "739D323071BA5A79EDEB9C09B8F3ACF2F60D204C6CAE0FAFFC5ADDC16EC1225A",
+   "bytes": 20908,
+   "sha256": "5805B8BDBA86EDCB9A3520784C5D5055E6792DEEE4FB044BED5724EC1FC69C28",
    "evidence_level": "REPORT"
   },
   {
