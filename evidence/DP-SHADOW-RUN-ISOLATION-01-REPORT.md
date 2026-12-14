@@ -261,8 +261,7 @@ shadow_ledger::tests::manifest_provenance_is_surfaced_on_the_ledger
 ### I.0 证据交付（GitHub Raw，只读）
 
 - 证据仓库：`https://github.com/linx2568/dp-shadow-run-isolation-01-evidence`
-- 固定提交：`f4702beb43f170b0d6ebe4e8b6fb7996364e6eeb`
-- Raw 前缀：`https://raw.githubusercontent.com/linx2568/dp-shadow-run-isolation-01-evidence/f4702beb43f170b0d6ebe4e8b6fb7996364e6eeb/`
+- Raw 前缀（main 分支）：`https://raw.githubusercontent.com/linx2568/dp-shadow-run-isolation-01-evidence/main/`
 - 11 个证据文件经 Raw 回源校验：HTTP 200，字节数与 SHA256 与 `MANIFEST.json` 全部一致。
 
 ### I.1 Git 状态（本轮未 add/commit/push）
