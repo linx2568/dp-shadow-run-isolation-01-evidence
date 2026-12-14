@@ -1,0 +1,48 @@
+{
+ "cutoff_iso": "2026-12-14T15:03:07+08:00",
+ "cutoff_ms": 1797231787000,
+ "tests": {
+  "core": {
+   "passed": 828,
+   "failed": 0,
+   "ignored": 7,
+   "seconds": 207.2,
+   "new_tests": 10,
+   "log": "evidence/core_test_isolation.log"
+  },
+  "desktop": {
+   "passed": 153,
+   "failed": 0,
+   "ignored": 1,
+   "seconds": 6.09,
+   "new_tests": 3,
+   "log": "evidence/desktop_test_isolation.log"
+  }
+ },
+ "inventory": {
+  "local_non_parquet_files": 5899,
+  "local_non_parquet_bytes": 2204419,
+  "legacy_before": 5898,
+  "unknown": 1,
+  "excluded_credentials": [
+   "data/session-key.json"
+  ],
+  "parquet_out_of_scope": {
+   "files": 867,
+   "bytes": 3630807999
+  }
+ },
+ "archive": {
+  "archived_files": 5898,
+  "archived_bytes": 2203770,
+  "hash_mismatches": 0,
+  "restore_mismatches": 0,
+  "credential_payload_copied": false
+ },
+ "gaps": [
+  "production VPS shadow_state.json/shadow_status.json/shadow_trades.jsonl not present locally; not frozen/hashed/archived",
+  "3.63 GB parquet book/ref archive not read or archived this round",
+  "second off-machine archive copy not yet placed",
+  "VPS hot-data occupancy and reclaimable space not read"
+ ]
+}

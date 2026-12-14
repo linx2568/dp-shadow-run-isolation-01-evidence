@@ -1,0 +1,2 @@
+{"action":"engage","actor":"operator","at_ms":1796788106514,"reason":"acceptance test","sequence":1}
+{"action":"disengage","actor":"operator","at_ms":1796788114099,"reason":"acceptance done","sequence":2}

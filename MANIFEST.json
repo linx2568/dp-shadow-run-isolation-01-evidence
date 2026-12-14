@@ -1,0 +1,79 @@
+{
+ "task": "DP-SHADOW-RUN-ISOLATION-01",
+ "generated_at": "2026-12-14T16:51:47+08:00",
+ "repo": "D:\\dev\\projects\\deep-prediction",
+ "head": "af7eaa08c3b99247fe9927ec971bd3ed86daee04",
+ "branch": "main",
+ "ahead": 34,
+ "behind": 0,
+ "committed_pushed": false,
+ "deployed": false,
+ "files": [
+  {
+   "file": "evidence/DP-SHADOW-RUN-ISOLATION-01-REPORT.md",
+   "bytes": 20469,
+   "sha256": "739D323071BA5A79EDEB9C09B8F3ACF2F60D204C6CAE0FAFFC5ADDC16EC1225A",
+   "evidence_level": "REPORT"
+  },
+  {
+   "file": "evidence/archive_verification.json",
+   "bytes": 1932122,
+   "sha256": "56D832FAEB1F2E9907D934158F4A551D0BEA7DA7C61939E7AFF5EFF089C5A03E",
+   "evidence_level": "OFFLINE-ARCHIVE-VERIFY"
+  },
+  {
+   "file": "evidence/boundary_inventory.json",
+   "bytes": 1932399,
+   "sha256": "CAA303F178C70B139E911335B8F86555B33AECE8A8ED553BBE9AC19CD9A0F210",
+   "evidence_level": "OFFLINE-INVENTORY"
+  },
+  {
+   "file": "evidence/code-delta-excerpts.md",
+   "bytes": 3502,
+   "sha256": "27A49F8445C05C521E6083578072C9D3EE327AF10CF7AF062C7940D96255A480",
+   "evidence_level": "UNIT-SOURCE"
+  },
+  {
+   "file": "evidence/core_test_isolation.log",
+   "bytes": 66629,
+   "sha256": "8186E6174B66FDA52696DC799ED629455CBBC47DFDCAFE2E0AA310471A9A8F88",
+   "evidence_level": "UNIT-TEST"
+  },
+  {
+   "file": "evidence/desktop_test_isolation.log",
+   "bytes": 13368,
+   "sha256": "034C2C176737A25D30A5E45871A623EB75B4E2FD678581A447C6793A63E37B0B",
+   "evidence_level": "UNIT-TEST"
+  },
+  {
+   "file": "evidence/run_id.rs",
+   "bytes": 12824,
+   "sha256": "80A3B3DAD9F45C44F68961E3A1F6338D9083C3F571A2E8A584066AD8AD3DA394",
+   "evidence_level": "UNIT-SOURCE"
+  },
+  {
+   "file": "evidence/sample-legacy-killswitch.ndjson",
+   "bytes": 205,
+   "sha256": "62B7136ED78F4BFBDFEA35E88A42A47283644CAE550D3237A42AD19E3DF39392",
+   "evidence_level": "LOCAL-LEGACY-DATA"
+  },
+  {
+   "file": "evidence/sample-legacy-label.json",
+   "bytes": 517,
+   "sha256": "173738B33C650354AE8284AD1D02C74EA17077C1CF96482A9F8ACB511778BA74",
+   "evidence_level": "LOCAL-LEGACY-DATA"
+  },
+  {
+   "file": "evidence/sample-new-record.jsonl",
+   "bytes": 852,
+   "sha256": "8473D4E7AD1CE9B4AE4AA2B5C27276559574ABC6FC398C271742420E4083048D",
+   "evidence_level": "MOCK"
+  },
+  {
+   "file": "evidence/sample-new-run-manifest.json",
+   "bytes": 569,
+   "sha256": "EC1DC76D2BFAB0966C3ED357FE11DFFB2EC27E6E221BBFE8D97AFBB908CCA166",
+   "evidence_level": "MOCK"
+  }
+ ]
+}
